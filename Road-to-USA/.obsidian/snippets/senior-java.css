@@ -1,0 +1,37 @@
+/* Senior Java Obsidian OS — calm technical theme snippet */
+.markdown-preview-view h1 {
+  border-bottom: 2px solid var(--background-modifier-border);
+  padding-bottom: 0.25em;
+}
+.markdown-preview-view h2 {
+  margin-top: 1.6em;
+  padding-left: 0.45em;
+  border-left: 4px solid var(--interactive-accent);
+}
+.markdown-preview-view blockquote {
+  border-left: 4px solid var(--interactive-accent);
+  background: var(--background-secondary);
+  padding: 0.6em 1em;
+}
+.markdown-preview-view table {
+  width: 100%;
+}
+.markdown-preview-view code {
+  font-size: 0.95em;
+}
+.callout[data-callout="senior"] {
+  --callout-color: 82, 139, 255;
+  --callout-icon: lucide-brain-circuit;
+}
+.callout[data-callout="prod"] {
+  --callout-color: 255, 128, 82;
+  --callout-icon: lucide-flame;
+}
+.callout[data-callout="interview"] {
+  --callout-color: 80, 190, 120;
+  --callout-icon: lucide-messages-square;
+}
+.callout[data-callout="anti"] {
+  --callout-color: 230, 80, 80;
+  --callout-icon: lucide-alert-triangle;
+}
